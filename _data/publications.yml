@@ -1,5 +1,8 @@
 # Publications
 highlight:  # publications to be shown on home page
+  - title: "Imaging exoplanets below the telescope stability limit"
+    link: "https://rferrerc.github.io/research/flip_nature/"
+    teaser: "publications/exoplanets.png"
   - title: "Video Reconstruction of Variable VLBI Observations with Neural Fields"
     link: "https://www.nature.com/articles/s41586-026-10988-5"
     teaser: "publications/kine_teaser.png"
@@ -98,6 +101,17 @@ papers:
   #   links:
   #     - "[Paper](https://arxiv.org/abs/2504.08046){: .btn .btn--orange}"
   #     - "[Project Website](https://diff-usion.cs.columbia.edu/){: .btn .btn--inverse}"
+  - title: "STeP: Solving Scientific Video Inverse Problems with Spatiotemporal Diffusion Priors"
+    authors: "B. Zhang, Z. Wu, B.T. Feng, Y. Song, Y. Yue, K.L. Bouman"
+    venue: "TMLR, 2026"
+    links:
+      - "[Paper](https://arxiv.org/abs/2504.07549){: .btn .btn--orange}"
+  - title: "Imaging exoplanets below the telescope stability limit"
+    authors: "R. Ferrer-Chavez, J.J. Wang, K.L. Bouman, W.T. Freeman, L. Pueyo, B.Y. Feng, M.D. Perrin"
+    venue: "Nature, 2026"
+    links:
+      - "[Paper](https://www.nature.com/articles/s41586-026-11213-z){: .btn .btn--orange}"
+      - "[Project Website](https://rferrerc.github.io/research/flip_nature/){: .btn .btn--inverse}"
   - title: "Revealing Fine Structure in Protoplanetary Disks with Physics Constrained Neural Fields"
     authors: "A. Levis\\*, N.H.T. Luong\\*, R. Teague, K.L. Bouman, M. Barraza-Alfaro, K. Flaherty (\\* equal contribution)"
     venue: "Nature Communications Engineering, 2026"
