@@ -1,9 +1,9 @@
 # News on the home page. Strings will be Markdown-ified.
 main:
   - date: "11/26"
-    info: "Check out our [new paper published in Nature](https://rferrerc.github.io/research/flip_nature/) on using machine learning tools to extract images of exoplanets hidden in James Webb Space Telescope data! Also featured in [Caltech news](https://www.caltech.edu/about/news/erasing-the-stars-to-find-exoplanets)!"
+    info: "Check out our [new paper](https://rferrerc.github.io/research/flip_nature/) published in Nature on using machine learning tools to extract images of exoplanets hidden in James Webb Space Telescope data! [Caltech news article](https://www.caltech.edu/about/news/erasing-the-stars-to-find-exoplanets)"
   - date: "09/26"
-    info: "Check out our [new paper published in Nature](https://www.nature.com/articles/s41586-026-10988-5) on using neural fields to image dynamic astronomical phenomena, including an astrophysical jet changing over 27 years!"
+    info: "Check out our [new paper](https://www.nature.com/articles/s41586-026-10988-5) published in Nature on using neural fields to image dynamic astronomical phenomena, including an astrophysical jet changing over 27 years!"
   - date: "09/26"
     info: "Our team's work on the Event Horizon Telescope is highlighted in an exhibit at the Smithsonian Air and Space Museum in DC on [Discovering Our Universe!](https://airandspace.si.edu/whats-on/exhibitions/us-national-science-foundation-discovering-our-universe)"
   - date: "09/26"
