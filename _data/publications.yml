@@ -101,6 +101,11 @@ papers:
   #   links:
   #     - "[Paper](https://arxiv.org/abs/2504.08046){: .btn .btn--orange}"
   #     - "[Project Website](https://diff-usion.cs.columbia.edu/){: .btn .btn--inverse}"
+  - title: "When the Prior Is Wrong: Probing Misspecified Diffusion Priors in Inverse Problems"
+    authors: "F. Wang, K.L. Bouman"
+    venue: "ICLR, 2027"
+    links:
+      - "[Paper](https://arxiv.org/html/2604.21066v3){: .btn .btn--orange}"
   - title: "STeP: Solving Scientific Video Inverse Problems with Spatiotemporal Diffusion Priors"
     authors: "B. Zhang, Z. Wu, B.T. Feng, Y. Song, Y. Yue, K.L. Bouman"
     venue: "TMLR, 2026"
